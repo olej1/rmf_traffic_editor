@@ -1,8 +1,10 @@
 import os
+from pathlib import Path
 import yaml
 from xml.etree.ElementTree import tostring as ElementToString
 from .building import Building
 from .etree_utils import indent_etree
+from .mujoco import make_mujoco_scene
 
 
 class Generator:
@@ -42,6 +44,25 @@ class Generator:
         with open(output_filename, 'w') as f:
             f.write(sdf_str)
         print(f'{len(sdf_str)} bytes written to {output_filename}')
+
+    def generate_mujoco(self, input_filename, output_filename,
+                        output_models_dir, asset_dir=None):
+        source = Path(input_filename)
+        output = Path(output_filename)
+        if source.resolve() == output.resolve() or (
+            output.exists() and output.samefile(source)
+        ):
+            raise ValueError('the input map and output scene must differ')
+
+        building = self.parse_editor_yaml(source)
+        models = Path(output_models_dir)
+        models.mkdir(parents=True, exist_ok=True)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        scene = make_mujoco_scene(
+            building, Path(asset_dir) if asset_dir else None, models, output,
+        )
+        scene.write(output, encoding='utf-8', xml_declaration=True)
+        print(f'MuJoCo scene written to {output}')
 
     def generate_nav(self, input_filename, output_dir):
         building = self.parse_editor_yaml(input_filename)

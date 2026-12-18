@@ -3,8 +3,7 @@ import argparse
 # Init overall parser and subparser
 parser = argparse.ArgumentParser(
     prog="building_map_generator",
-    description="Generate .world files, map models, and navigation maps"
-                "for running in Gazebo or Ignition!"
+    description="Generate simulation worlds and navigation maps"
 )
 subparsers = parser.add_subparsers(help="Commands:", dest="command")
 
@@ -29,6 +28,17 @@ gazebo_parser = subparsers.add_parser(
     'gazebo',
     help='Generate .world file and map model.sdf for Gazebo',
     parents=[shared_parser]
+)
+
+mujoco_parser = subparsers.add_parser(
+    'mujoco',
+    help='Generate a MuJoCo MJCF scene for the reference floor',
+)
+mujoco_parser.add_argument('INPUT', help='Input building.yaml file to process')
+mujoco_parser.add_argument('OUTPUT_WORLD', help='Path to the output MJCF file')
+mujoco_parser.add_argument('OUTPUT_MODEL_DIR', help='Directory for assets')
+mujoco_parser.add_argument(
+    '--asset-dir', help='Import furniture from local SDF model directories',
 )
 
 nav_parser = subparsers.add_parser(

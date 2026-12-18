@@ -1,0 +1,186 @@
+{
+  "OpenRobotics/AdjTable": {
+    "version": 4,
+    "sha256": "f5c80739fb4fae8206344e0588a6a8d234ead1318ed8a06d6d1e8c82c92b4437"
+  },
+  "OpenRobotics/Ambulance2": {
+    "version": 2,
+    "sha256": "d97847bed7ab3d3675e29fdebe7e6e439baaaac907381bf941d8ae97a812f968"
+  },
+  "OpenRobotics/BigCubicle": {
+    "version": 4,
+    "sha256": "417a88cea8a8254cb3d6960417b49a79e80cc1cf78e1f607fe8c8e74e929e26b"
+  },
+  "OpenRobotics/CGMVanguard": {
+    "version": 2,
+    "sha256": "f6eb1330fc083c37fbc95b86b90ca2bba0244f237c42e148725f47196b8ecb65"
+  },
+  "OpenRobotics/CoffeeTable": {
+    "version": 2,
+    "sha256": "a967cffcd8af482c9873ff724ca8564459c7dc167b40014bfadd9279c2e57df6"
+  },
+  "OpenRobotics/Coke": {
+    "version": 7,
+    "sha256": "dc0aa3cdf304bd3715889d83e13ea39304515e5dfaef1da68177ccc328e2e504"
+  },
+  "OpenRobotics/ConfTable": {
+    "version": 3,
+    "sha256": "9092e9e1ab4674867017406028720c0fa2ea64819e5eea053cc6790c4a387409"
+  },
+  "OpenRobotics/DeskChair": {
+    "version": 2,
+    "sha256": "908e5186cf0b984a8d37b612068fbd594e42d5d42d24e6d28b43cdbd816074e8"
+  },
+  "OpenRobotics/Drawer": {
+    "version": 2,
+    "sha256": "5d53702e45435df493df51c05e559382c44d158b492f4ab5f992537a024e161d"
+  },
+  "OpenRobotics/ElderLadyPatient": {
+    "version": 2,
+    "sha256": "56ecd1c48b672484d5f7dc129a8e789e77a6d0524b4c16556ee00b1f6be410c2"
+  },
+  "OpenRobotics/ElderMalePatient": {
+    "version": 2,
+    "sha256": "db7e9d2235107aadfbf7b3360c2c286beeaf0b725b2144e87be56220db0af2aa"
+  },
+  "OpenRobotics/FemaleVisitor": {
+    "version": 2,
+    "sha256": "5454b3bf1ac579851b9874179dcb0c30f6115996be8ad28290f5d0416c88f95e"
+  },
+  "OpenRobotics/FemaleVisitorSit": {
+    "version": 2,
+    "sha256": "84d2a9c65c6e8841d9671e9cb871d2c3834ae303a0086d55f5d9e37a9579d1fd"
+  },
+  "OpenRobotics/Fridge": {
+    "version": 2,
+    "sha256": "b1c47076e1ba673d34bb6ea427ae5c08224017084fd3f28ef691ac247726e01e"
+  },
+  "OpenRobotics/IVStand": {
+    "version": 2,
+    "sha256": "874383744f719ac95892f980fbd774fa31ef79c29cbe10252a234cbc8f25f848"
+  },
+  "OpenRobotics/LitterBin": {
+    "version": 2,
+    "sha256": "c642e93ba06627d6e186c7f67bf1113f65c1b7c983c46447bef0c8880909f218"
+  },
+  "OpenRobotics/MainTable": {
+    "version": 2,
+    "sha256": "9c0208bb610fe86e34ff2db3a8b7916768486ba246d3f3a67e1c7e407b32e57a"
+  },
+  "OpenRobotics/MaleVisitorOnPhone": {
+    "version": 2,
+    "sha256": "b9d7538433569ddb9e62f21034490ff933a1db6d81a7895fff1a8a7d40742d22"
+  },
+  "OpenRobotics/MaleVisitorSit": {
+    "version": 2,
+    "sha256": "7bba6117aa8b1de518801c9b14a66600026adc28e531f3e58b6c758ca10914d3"
+  },
+  "OpenRobotics/MetalCabinet": {
+    "version": 2,
+    "sha256": "c2644af380a622d1cb3ef0fce40d69ad1dcd8ce49416bcae4d36d0274e9dbea5"
+  },
+  "OpenRobotics/MetalCabinetYellow": {
+    "version": 3,
+    "sha256": "307c942f7765cab6013752ca7eded243c62783266cb2b6f546e68fb91879a7a3"
+  },
+  "OpenRobotics/MonitorAndKeyboard": {
+    "version": 2,
+    "sha256": "25da14ed3ae478faad55035abf0cc1c094160fc183b8e20f90f4f0f62ce92f3a"
+  },
+  "OpenRobotics/MopCart2": {
+    "version": 2,
+    "sha256": "181738fd9f0addb7d6c00d18cad50fa2fe2f2266628c08b3b21e1fa4a7b99deb"
+  },
+  "OpenRobotics/Nurse": {
+    "version": 2,
+    "sha256": "665e6a4af2462c60dc45ee54d202057c48b6b64eaf3d7fd97c7d0d54236cffc0"
+  },
+  "OpenRobotics/NurseTable": {
+    "version": 2,
+    "sha256": "b95b9c22555d0b02619abbd38bc514b0965663c4e11eb12326f930bb27b6feb6"
+  },
+  "OpenRobotics/Oak tree": {
+    "version": 7,
+    "sha256": "ae128176f707b571d2a2a47a1ab6b80596e81d96402501a64f4f28a49543daa5"
+  },
+  "OpenRobotics/OfficeChairBlack": {
+    "version": 2,
+    "sha256": "c1984e58808c4a3660d597c8d3fc34126d7812fb2f3b3f905de2a73897ea7eae"
+  },
+  "OpenRobotics/OfficeChairBlue": {
+    "version": 3,
+    "sha256": "519f7b7e5cf948dbe2fe993931a01899bdb7ea104fa38a1369e18af7d159ec5a"
+  },
+  "OpenRobotics/OfficeChairGrey": {
+    "version": 2,
+    "sha256": "b2410b35d42ca53db4e563e06c2e1449c59d159777a82a80de192f4078aa786f"
+  },
+  "OpenRobotics/OpScrubs": {
+    "version": 3,
+    "sha256": "43a5a827e66e7634de00dd3f92a47a677ccebf020bbf80581b5a3780069b2d6c"
+  },
+  "OpenRobotics/PatientFSit": {
+    "version": 2,
+    "sha256": "23c94538b01818d163e5df4d93aef8e88fd2201e57dbf08a85d9a4a3fcc7aefa"
+  },
+  "OpenRobotics/PatientWheelChair": {
+    "version": 4,
+    "sha256": "52d1d43fc56b093ff8f44e151b42894dee11fc283ed19243f7a53129e9a90e76"
+  },
+  "OpenRobotics/Pine Tree": {
+    "version": 7,
+    "sha256": "7c862300d9c3ae05fd23678dd59328c8b03feeafe93d5a87cf3879a960986ff0"
+  },
+  "OpenRobotics/Playground": {
+    "version": 4,
+    "sha256": "55ef684a233055ac790868b32fb0beaedf11f758f57b7e47526434cba401b1eb"
+  },
+  "OpenRobotics/PotatoChipChair": {
+    "version": 3,
+    "sha256": "97ea8b33161f6ca424e45065d01af8f54aea0c1f2db544b27e5203313e675fbd"
+  },
+  "OpenRobotics/SUV": {
+    "version": 4,
+    "sha256": "729c066a1a2c1ba75a4453050a3c5022f02ccdfa75a4d4db4bab56104e3a1d54"
+  },
+  "OpenRobotics/Scrubs": {
+    "version": 2,
+    "sha256": "1e4a5fbdfc8d02c688290d1c4e39430ec872bf3f976c5fc720cf6e98c740aea7"
+  },
+  "OpenRobotics/SmallCubicle": {
+    "version": 3,
+    "sha256": "f35839258f9225b036a5468d007005477d8515a60ab586803b4a80534d1a7b2c"
+  },
+  "OpenRobotics/SquareShelf": {
+    "version": 3,
+    "sha256": "0f0c4cabd0c4259513f9ac0c623928fec22aa5f9aa31c551513722266fc69b01"
+  },
+  "OpenRobotics/SurgicalTrolleyMed": {
+    "version": 3,
+    "sha256": "9f20c9dfe9baa0efc176b1a38bf06150b1f4ed91d45a9336e043313c4705b6b1"
+  },
+  "OpenRobotics/Table": {
+    "version": 4,
+    "sha256": "3a720ef2a8e2f416e0ed017b2e13936f08f6f7c97829c9ea4b0d15380e36163d"
+  },
+  "OpenRobotics/Toilet": {
+    "version": 2,
+    "sha256": "27f2bf063764bf8ff7f0e0d1599457902daa87c03d58e7b2a6e1e5b4fec18d86"
+  },
+  "OpenRobotics/TrashBin": {
+    "version": 2,
+    "sha256": "ff38c8c7d7163145083e75166201a0d8c594c3170451ecf753fc77e173c00de3"
+  },
+  "OpenRobotics/VendingMachine": {
+    "version": 4,
+    "sha256": "1fd4f30bbe2a050dde5b45b95a3e90f2ed9e80cdca63c636e4cc9c531bb98363"
+  },
+  "OpenRobotics/VisitorKidSit": {
+    "version": 2,
+    "sha256": "c913b16f720e9e044ee8f524ba14676a25807ca76f98f2f1bd0d2a15c1362122"
+  },
+  "OpenRobotics/WhiteCabinet": {
+    "version": 2,
+    "sha256": "2ca6777f1a77f919ac97715e3dfc5439abf35e58fe46794063dfad2dae6bb44d"
+  }
+}

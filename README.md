@@ -65,3 +65,63 @@ ros2 run rmf_building_map_tools building_map_model_downloader \
 ros2 run rmf_building_map_tools building_map_generator nav \
   ${building_map_path} ${output_nav_graphs_dir}
 ```
+
+### MuJoCo patrol demos
+
+The Office and Clinic demos export furnished scenes from the Open-RMF building
+maps, then run a full patrol using ROS 2 Jazzy and MuJoCo. They use the selected
+map's L1 floor contours, furniture, navigation graph and door names.
+
+**Requirements** are Docker with Linux containers, Bash and internet access.
+On Apple Silicon, Docker must support running Linux AMD64 containers for the
+pinned Open-RMF dispatcher image. The MuJoCo container builds natively.
+
+From a terminal:
+
+```bash
+git clone --branch mujoco-map-generator https://github.com/olej1/rmf_traffic_editor.git
+cd rmf_traffic_editor
+docker build -t rmf-mujoco-demo:jazzy -f examples/mujoco/Dockerfile examples/mujoco
+bash examples/mujoco/run.sh office
+bash examples/mujoco/run.sh clinic
+```
+
+Run the two demos in sequence. The first run downloads the Docker images
+and furniture archives. The scripts get the maps from the pinned Open-RMF
+image, download the pinned model archives from Gazebo Fuel, prepare Clinic's
+Collada meshes and JPEG textures, export the scene and wait for Open-RMF to
+confirm the dispatched task ID as `completed`.
+
+| Demo | Patrol checkpoints in order | Expected scene |
+| --- | --- | --- |
+| Office | `coe` → `pantry` → `hardware_2` → `lounge` | L1, 79 model instances |
+| Clinic | `L1_left_treatment_1` → `L1_left_nurse_center` → `L1_sub_waiting_area_2` | L1, 404 model instances |
+
+Results appear in `mujoco-demo/office/` and `mujoco-demo/clinic/`. Each has
+an MJCF scene, its `models/` directory, a dispatch log and a `patrol.log`
+containing recorded robot poses. Keep the scene and model files together
+when moving them. The demos use planar robot models, virtual door state
+messages and single-floor patrols. Local obstacle avoidance, physical
+door motion and lift trips would require additional simulation components.
+
+#### Replay the recorded patrol
+
+For the 3D replay, install MuJoCo in a local Python environment:
+
+```bash
+python3 -m venv .venv-mujoco
+.venv-mujoco/bin/python -m pip install mujoco==3.5.0
+```
+
+On macOS, run from a regular Terminal in the repository root:
+
+```bash
+PYTHONPATH=examples/mujoco .venv-mujoco/bin/python .venv-mujoco/bin/mjpython \
+  -m stage2.replay_patrol mujoco-demo/office/office.xml mujoco-demo/office/patrol.log \
+  --follow tinyRobot1 --speed 4
+```
+
+For Clinic, use `mujoco-demo/clinic/clinic.xml`, `mujoco-demo/clinic/patrol.log`
+and `--follow deliveryRobot_1`. On Linux, omit the
+`.venv-mujoco/bin/mjpython` argument. The replay reads the recorded state
+and does not require Docker.
